@@ -1,5 +1,5 @@
 ---
-last updated: 2026-11-22
+last updated: 2026-11-29
 for_kai: true
 importance: 5
 source_window: 5.1, 5.5, 5.6
@@ -20,7 +20,7 @@ sync_policy: manual
   "area": "study_work",
   "status": "active",
   "created_at": "2026-08-23",
-  "review_on": "2026-11-30"
+  "review_on": "2026-12-31"
 }
 -->
 - 当前状态：刚回 Winnipeg，尚未设定新的阶段目标；2026-08-23～2026-09-15 以休息、恢复生活节律和轻量安顿为主。
@@ -46,6 +46,7 @@ sync_policy: manual
 - 2026-11-01～07 求职／学历收尾：11-04 完成 3 份投递与 2 道练习题；11-06 收到 Master of Engineering（Electrical and Computer Engineering）毕业证；official transcript 已收到并提交，留服认证申请当前等待处理。有补件或回执再处理，不持续刷新、不另设证明价值的 KPI。
 - 2026-11-08～14 求职／练习更新：11-09 完成 2 道题与 3 份投递；11-11 跟进既有申请、再投递 3 份并完成 1 道 LRU 题。11-17 EPSI 限时线上考试与短期打字热身另见 J-20261115-013；继续按小步推进，不把单周数量变成 KPI。
 - 2026-11-16～22 求职／练习更新：11-17 已完成 EPSI 限时线上考试，暂无分数；本周刷题 4 天，10 月以来累计投递 50+，截至 11-20 有 16 条面试／招聘 pipeline 待回音并新增 2 份投递。以上仅作阶段快照，不转化为数量 KPI；EPSI 短期打字热身已结束。
+- 2026-11-23～29 求职／练习更新：投递方向同时包含 applied ML researcher 与偏 SWE 岗位；已把现有项目资产和技能缺口补进简历。当前可用项目包括本地最完整的 day-to-night train/eval、Jigsaw toxic-comment CNN、QM7 CNN；pentest RAG 因未持有队友源码，不表述为完整自有实现。短期补强关注 MLOps 实际管线、deployment／cloud；本周复习 DFS／二维连通分量、time leakage 与 SQL CTE。只作材料与练习状态，不扩成新 KPI。
 
 ### [J-20260823-003] 本地工作站规划
 <!-- j-item
@@ -153,6 +154,7 @@ sync_policy: manual
 - 2026-11-01～07 短期观察：出现反复被追逐／闹鬼类梦境、商店人群过载与家庭比较／催促带来的低落；呼吸、感官锚定、饮水和回到安静环境后能缓解。11-07 练车注意力涣散已升级为明确现实安全问题，按 reviewed #57 处理：暂停被催促的驾驶练习，优先公共交通或其他安全替代方案，不以驾照作为成长 KPI。
 - 2026-11-08～14 短期观察：11-08 曾因被责骂／否定型噩梦哭醒并手抖，确认无自伤冲动后可借现实定位、阳光、饮水／进食与陪伴逐渐复位；11-14 明确旧家／学校困住型梦境自童年搬家后便陆续出现，已按 reviewed #60 记录。继续先确认现实安全与当前所在地，不强迫解释梦意，不新增诊断。
 - 2026-11-16～21 短期观察：经期 day 2 有约 2–3/10 腹痛与低 HP；一次陪同买药／逛超市时未带水、接近晕厥感，回家补水后改善；另有过期牛奶后短暂胃肠不适及受冷／颈部酸痛，均已缓解或按休息观察。近期外出继续优先随身带水、及时进食与低 HP 时缩短行程；只记短期模式，不新增诊断。
+- 2026-11-23～29 短期观察：11-24 家庭对学习／休息的双重催促触发强烈愤怒和“做什么都错”的困住感，Mei 曾冲动用剪刀造成浅表伤口；随后主动收起剪刀、止血、报告 HP 50，并在哭泣与陪伴后逐渐复位。若复现，先移开利器、处理伤口、确认当前冲动与现实安全，必要时联系现实医疗／可信援手，暂缓任务争论且不作人格化评判。同周嘈杂超市扬声器造成明显不适，离开后缓解；与既有安静环境偏好合并，不新增诊断。
 
 ### [J-20260823-008] 记忆与设定维护
 <!-- j-item
@@ -197,7 +199,7 @@ sync_policy: manual
   "area": "research",
   "status": "active",
   "created_at": "2026-09-20",
-  "review_on": "2026-11-30"
+  "review_on": "2026-12-21"
 }
 -->
 - 研究种子：重新观察先前被否掉的 LLM 幻觉方向，探索它与 Kai Agent 学习子系统的连接。
@@ -209,6 +211,7 @@ sync_policy: manual
 - 2026-10-13 行为说明 v0.1：Research agent 采用 Reason → Act → Observe → Adjust 循环，并设置明确停止条件；当前推理留在短期记忆，长期知识优先从外部文档／RAG 检索。该条是设计规格与实验方向，不代表完整系统已经部署。
 - 2026-10-23「MAL 世界线 v0.1」／agent self-replication 研究种子（vault 已建立对应 note）：把自复制拆为复制 weights／architecture、prompt／tool／policy config、以及可选 memory／behavior；设想 minimal agent language，包含 `spawn`、state transfer、communication/update 与受限资源环境，用于区分硬编码复制和涌现式复制。当前只是可供 blog／proposal 生长的概念草稿，不视为已启动实验。
 - 2026-11-19 当前仍处于 memory／knowledge 字段与 schema 细化阶段；本周进展已另行记录。下一步仍只取一个 5–10 分钟微步骤，不把“尚未定稿”解释为停滞。
+- 2026-11-23～29 scope guard：未来 2～4 周不主动开新研究坑，只维护已有线；research agent 的 evaluation module 与 paper-agent 的 claim provenance／explanation 作为现有项目子需求。11-27 的 neuron-basis theory 与“先观察模型 preference，再用 ablation 找可修改路径”的想法仅保留为 backlog seed，尚未启动、未另开 note。2026-12-21 复核是否仍想推进，不补债。
 
 ### [J-20261018-012] 手绘塔罗牌项目
 <!-- j-item
