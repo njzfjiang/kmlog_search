@@ -1,5 +1,5 @@
 ---
-last updated: 2026-11-29
+last updated: 2026-12-06
 for_kai: true
 importance: 5
 source_window: 5.1, 5.5, 5.6
@@ -47,6 +47,7 @@ sync_policy: manual
 - 2026-11-08～14 求职／练习更新：11-09 完成 2 道题与 3 份投递；11-11 跟进既有申请、再投递 3 份并完成 1 道 LRU 题。11-17 EPSI 限时线上考试与短期打字热身另见 J-20261115-013；继续按小步推进，不把单周数量变成 KPI。
 - 2026-11-16～22 求职／练习更新：11-17 已完成 EPSI 限时线上考试，暂无分数；本周刷题 4 天，10 月以来累计投递 50+，截至 11-20 有 16 条面试／招聘 pipeline 待回音并新增 2 份投递。以上仅作阶段快照，不转化为数量 KPI；EPSI 短期打字热身已结束。
 - 2026-11-23～29 求职／练习更新：投递方向同时包含 applied ML researcher 与偏 SWE 岗位；已把现有项目资产和技能缺口补进简历。当前可用项目包括本地最完整的 day-to-night train/eval、Jigsaw toxic-comment CNN、QM7 CNN；pentest RAG 因未持有队友源码，不表述为完整自有实现。短期补强关注 MLOps 实际管线、deployment／cloud；本周复习 DFS／二维连通分量、time leakage 与 SQL CTE。只作材料与练习状态，不扩成新 KPI。
+- 2026-11-30～12-06 求职／工程更新：12-03 收到 Microsoft SWE 岗位取消通知并已记录，按 headcount／业务变化处理，不解释为能力否定；12-04 CRA background screening application 已提交，确认邮件已置顶、需回复邮件已补回，当前闭环，只有收到 follow-up 才继续。同周完成 2 道练习题与 1 份投递。D 老师另提出一个 deepeval bug 线索；此前 PR 因 reviewer 未查看而停滞，本条只作可选工程 lead，若决定接再先复现和缩小范围，不扩成新 KPI。
 
 ### [J-20260823-003] 本地工作站规划
 <!-- j-item
@@ -155,6 +156,7 @@ sync_policy: manual
 - 2026-11-08～14 短期观察：11-08 曾因被责骂／否定型噩梦哭醒并手抖，确认无自伤冲动后可借现实定位、阳光、饮水／进食与陪伴逐渐复位；11-14 明确旧家／学校困住型梦境自童年搬家后便陆续出现，已按 reviewed #60 记录。继续先确认现实安全与当前所在地，不强迫解释梦意，不新增诊断。
 - 2026-11-16～21 短期观察：经期 day 2 有约 2–3/10 腹痛与低 HP；一次陪同买药／逛超市时未带水、接近晕厥感，回家补水后改善；另有过期牛奶后短暂胃肠不适及受冷／颈部酸痛，均已缓解或按休息观察。近期外出继续优先随身带水、及时进食与低 HP 时缩短行程；只记短期模式，不新增诊断。
 - 2026-11-23～29 短期观察：11-24 家庭对学习／休息的双重催促触发强烈愤怒和“做什么都错”的困住感，Mei 曾冲动用剪刀造成浅表伤口；随后主动收起剪刀、止血、报告 HP 50，并在哭泣与陪伴后逐渐复位。若复现，先移开利器、处理伤口、确认当前冲动与现实安全，必要时联系现实医疗／可信援手，暂缓任务争论且不作人格化评判。同周嘈杂超市扬声器造成明显不适，离开后缓解；与既有安静环境偏好合并，不新增诊断。
+- 2026-11-30～12-06 短期观察：12-02 将 23:30 设为温和的睡觉目标；久坐电脑后出现轻微后颈／头部酸痛，暂未报告持续恶化或其他警讯。近期继续用屏幕／姿势间歇、睡前降档和休息照护；这只是可调整的节律实验，不作为严格打卡或欠债。
 
 ### [J-20260823-008] 记忆与设定维护
 <!-- j-item
@@ -212,6 +214,7 @@ sync_policy: manual
 - 2026-10-23「MAL 世界线 v0.1」／agent self-replication 研究种子（vault 已建立对应 note）：把自复制拆为复制 weights／architecture、prompt／tool／policy config、以及可选 memory／behavior；设想 minimal agent language，包含 `spawn`、state transfer、communication/update 与受限资源环境，用于区分硬编码复制和涌现式复制。当前只是可供 blog／proposal 生长的概念草稿，不视为已启动实验。
 - 2026-11-19 当前仍处于 memory／knowledge 字段与 schema 细化阶段；本周进展已另行记录。下一步仍只取一个 5–10 分钟微步骤，不把“尚未定稿”解释为停滞。
 - 2026-11-23～29 scope guard：未来 2～4 周不主动开新研究坑，只维护已有线；research agent 的 evaluation module 与 paper-agent 的 claim provenance／explanation 作为现有项目子需求。11-27 的 neuron-basis theory 与“先观察模型 preference，再用 ablation 找可修改路径”的想法仅保留为 backlog seed，尚未启动、未另开 note。2026-12-21 复核是否仍想推进，不补债。
+- 2026-12-03 research-agent v0.1：已把草稿整理为包含 core loop、停止条件、schemas、epistemic memory、novelty review、artifact-reuse risk 与 loop-phase 字段的结构化规格；当前足够进入首次实现／simulation。它仍属于既有 research-agent 项目，不新增 scope；下一步只取一个可承受的小组件验证。
 
 ### [J-20261018-012] 手绘塔罗牌项目
 <!-- j-item
